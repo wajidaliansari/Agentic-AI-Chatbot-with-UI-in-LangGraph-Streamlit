@@ -1,0 +1,1 @@
+A conversational AI chatbot built using LangGraph, LangChain, Groq LLM, and Streamlit. This project demonstrates how to create an AI-powered chat application with memory, conversation management, and real-time streaming responses.
